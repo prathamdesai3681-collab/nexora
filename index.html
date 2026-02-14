@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nexora – Enter the AI Era</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #000;
+            color: white;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-top: 100px;
+            color: #00f7ff;
+            text-shadow: 0 0 20px #00f7ff;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #00f7ff; }
+            to { text-shadow: 0 0 30px #ff00ff; }
+        }
+
+        p {
+            font-size: 1.2em;
+            color: #ccc;
+            animation: fadeIn 2s ease-in;
+        }
+
+        .btn {
+            margin-top: 30px;
+            padding: 15px 30px;
+            font-size: 1em;
+            color: #000;
+            background: #00f7ff;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 0 20px #00f7ff;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #ff00ff;
+            box-shadow: 0 0 30px #ff00ff;
+            transform: scale(1.1);
+        }
+
+        .section {
+            margin-top: 120px;
+            padding: 50px;
+            animation: fadeIn 2s ease-in;
+        }
+
+        .card {
+            display: inline-block;
+            width: 250px;
+            margin: 20px;
+            padding: 20px;
+            background: #111;
+            border-radius: 15px;
+            box-shadow: 0 0 15px #00f7ff;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            box-shadow: 0 0 25px #ff00ff;
+            transform: scale(1.05);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        #tools {
+            margin-top: 150px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>NEXORA</h1>
+    <p>Enter the AI Era. Without Overwhelm.</p>
+    <button class="btn" onclick="scrollToTools()">Start Exploring</button>
+
+    <div id="tools" class="section">
+        <div class="card">
+            <h3>AI Prompt Builder</h3>
+            <p>Create powerful prompts easily.</p>
+        </div>
+
+        <div class="card">
+            <h3>AI Tool Finder</h3>
+            <p>Discover the right AI tools fast.</p>
+        </div>
+
+        <div class="card">
+            <h3>Productivity Stack</h3>
+            <p>Build your AI-powered workflow.</p>
+        </div>
+    </div>
+
+    <script>
+        function scrollToTools() {
+            document.getElementById("tools").scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+    </script>
+
+</body>
+</html>
